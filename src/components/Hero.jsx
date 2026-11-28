@@ -32,6 +32,9 @@ function Hero() {
           <a href="#contacto" className="button-secondary">
             Contactarme
           </a>
+          <a href="/cv-ezequiel.pdf" download className="button-secondary">
+            Descargar CV ↓
+          </a>
         </div>
 
         <div className="hero-stack">

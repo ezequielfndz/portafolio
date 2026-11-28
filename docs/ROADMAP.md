@@ -79,7 +79,7 @@ El proyecto se desarrolla de forma incremental, utilizando sprints para organiza
 - [x] Incorporar las tecnologías y herramientas utilizadas.
 - [x] Agregar información de contacto.
 - [x] Incorporar enlace al perfil de GitHub.
-- [ ] Incorporar CV descargable.
+- [x] Incorporar CV descargable.
 - [ ] Revisar y completar los enlaces profesionales.
 
 ---
