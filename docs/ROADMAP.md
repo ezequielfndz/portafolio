@@ -70,7 +70,7 @@ El proyecto se desarrolla de forma incremental, utilizando sprints para organiza
 
 ## Sprint 5 — Contenido profesional
 
-**Estado:** En progreso
+**Estado:** Completado
 
 ### Objetivos
 

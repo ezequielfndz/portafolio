@@ -32,7 +32,11 @@ function Hero() {
           <a href="#contacto" className="button-secondary">
             Contactarme
           </a>
-          <a href="/cv-ezequiel.pdf" download className="button-secondary">
+          <a
+            href="/cv-ezequielf.pdf"
+            download="Ezequiel-Fernandez-CV.pdf"
+            className="button-secondary"
+          >
             Descargar CV ↓
           </a>
         </div>
