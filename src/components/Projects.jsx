@@ -1,3 +1,16 @@
+import { projects } from '../data/projects';
+
+function ProjectLink({ href, label, pending }) {
+  if (!href) {
+    return <span className="project-disabled">{pending}</span>;
+  }
+
+  return (
+    <a href={href} target="_blank" rel="noreferrer">
+      {label} ↗
+    </a>
+  );
+}
 
 function Projects() {
   return (
@@ -11,83 +24,73 @@ function Projects() {
         </p>
       </div>
 
-      <article className="project-card">
-        <div className="project-information">
-          <div className="project-title-row">
-            <div>
-              <p className="project-category">
-                FEATURED PROJECT / 001
-              </p>
-              <h3>Atrapados Entre Telas</h3>
+      {projects.map((project, index) => (
+        <article className="project-card" key={project.id}>
+          <div className="project-information">
+            <div className="project-title-row">
+              <div>
+                <p className="project-category">
+                  {index === 0 ? 'FEATURED PROJECT' : 'PROJECT'} /{' '}
+                  {String(index + 1).padStart(3, '0')}
+                </p>
+                <h3>{project.title}</h3>
+              </div>
+
+              <span className="project-status">
+                <span></span>
+                {project.status}
+              </span>
             </div>
 
-            <span className="project-status">
-              <span></span>
-              EN DESARROLLO
-            </span>
+            <p className="project-description">{project.description}</p>
+
+            <div className="project-features">
+              {project.features.map((feature) => (
+                <span key={feature}>{feature}</span>
+              ))}
+            </div>
+
+            <div className="project-technologies">
+              {project.technologies.map((tech) => (
+                <span key={tech}>{tech}</span>
+              ))}
+            </div>
+
+            <div className="project-links">
+              <ProjectLink
+                href={project.demoUrl}
+                label="Ver demo"
+                pending="Demo próximamente"
+              />
+              <ProjectLink
+                href={project.repoUrl}
+                label="Ver repositorio"
+                pending="Repositorio próximamente"
+              />
+            </div>
           </div>
 
-          <p className="project-description">
-            Desarrollo de una tienda online con sistema
-            de gestión de productos, carrito de compras
-            y procesamiento de pedidos. El proyecto
-            integra un frontend propio con un backend
-            desarrollado en Node.js y una base de datos
-            SQLite.
-          </p>
+          <div className="project-preview">
+            <div className="project-preview-header">
+              <span>{project.preview.label}</span>
+              <span>{project.preview.date}</span>
+            </div>
 
-          <div className="project-features">
-            <span>Catálogo de productos</span>
-            <span>Carrito y pedidos</span>
-            <span>Control de stock</span>
-            <span>Panel administrativo</span>
-            <span>Gift cards</span>
-            <span>Seguridad y autenticación</span>
-          </div>
-
-          <div className="project-technologies">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Node.js</span>
-            <span>SQLite</span>
-          </div>
-
-          <div className="project-links">
-            <span className="project-disabled">
-              Demo próximamente
-            </span>
-
-            <span className="project-disabled">
-              Repositorio próximamente
-            </span>
-          </div>
-        </div>
-
-        <div className="project-preview">
-          <div className="project-preview-header">
-            <span>ATRAPADOS ENTRE TELAS / E-COMMERCE</span>
-            <span>01 — 2026</span>
-          </div>
-
-          <div className="project-image-wrapper">
+            <div className="project-image-wrapper">
               <img
-                src="/images/atrapados-preview.webp"
-                srcSet="
-                  /images/atrapados-preview-640.webp 640w,
-                  /images/atrapados-preview.webp 1200w
-                "
+                src={project.preview.image}
+                srcSet={`${project.preview.image640} 640w, ${project.preview.image} 1200w`}
                 sizes="(max-width: 700px) 100vw, 615px"
-                alt="Página principal de Atrapados Entre Telas"
-                width="1200"
-                height="899"
+                alt={project.preview.alt}
+                width={project.preview.width}
+                height={project.preview.height}
                 loading="lazy"
                 decoding="async"
               />
+            </div>
           </div>
-        </div>
-      </article>
-
+        </article>
+      ))}
     </section>
   );
 }

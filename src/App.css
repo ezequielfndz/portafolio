@@ -553,6 +553,20 @@
   cursor: not-allowed;
 }
 
+.project-card + .project-card {
+  margin-top: 32px;
+}
+
+.project-links a {
+  color: var(--accent-text);
+  font-size: 12px;
+  transition: color 0.2s ease;
+}
+
+.project-links a:hover {
+  color: var(--text-main);
+}
+
 
 /* CONTACT */
 
