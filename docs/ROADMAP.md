@@ -53,7 +53,7 @@ El proyecto se desarrolla de forma incremental, utilizando sprints para organiza
 
 ## Sprint 4 — Responsive Design y UX
 
-**Estado:** En progreso
+**Estado:** Completado
 
 ### Objetivos
 
@@ -64,13 +64,13 @@ El proyecto se desarrolla de forma incremental, utilizando sprints para organiza
 - [x] Validar diferentes resoluciones y tablets.
 - [x] Mejorar los aspectos pendientes de accesibilidad.
 - [x] Revisar animaciones y transiciones.
-- [ ] Realizar una revisión general de experiencia de usuario.
+- [x] Realizar una revisión general de experiencia de usuario.
 
 ---
 
 ## Sprint 5 — Contenido profesional
 
-**Estado:** Completado
+**Estado:** En progreso
 
 ### Objetivos
 
