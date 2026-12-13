@@ -1,5 +1,32 @@
 export const projects = [
   {
+    id: 'modern-rpg',
+    title: 'Modern RPG',
+    status: 'EN LÍNEA',
+    description:
+      'Sitio de reseñas de juegos RPG con comunidad: catálogo, reseñas y puntuaciones, perfiles con insignias, discusiones, propuestas de juegos con moderación y una trivia con ranking. La base de datos tiene permisos reales (RLS) probados con pgTAP y la trivia mide el tiempo en el servidor para que no se pueda hacer trampa.',
+    features: [
+      'Reseñas y puntuaciones',
+      'Login con GitHub, Google y email',
+      'Perfiles e insignias',
+      'Discusiones y moderación',
+      'Trivia con rankings',
+      'Panel de administración',
+    ],
+    technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Vitest', 'pgTAP', 'Vercel'],
+    demoUrl: 'https://modern-rpg.vercel.app',
+    repoUrl: 'https://github.com/ezequielfndz/modern-rpg',
+    preview: {
+      label: 'MODERN RPG / RESEÑAS DE JUEGOS',
+      date: '12 — 2026',
+      image: '/images/modern-rpg-preview.webp',
+      image640: '/images/modern-rpg-preview-640.webp',
+      alt: 'Catálogo de juegos de Modern RPG',
+      width: 1200,
+      height: 899,
+    },
+  },
+  {
     id: 'atrapados-entre-telas',
     title: 'Atrapados Entre Telas',
     status: 'EN DESARROLLO',
