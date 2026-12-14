@@ -1126,6 +1126,106 @@
 @keyframes lava-3 { to { transform: translate(30vmax, -25vmax) scale(1.2); } }
 @keyframes lava-4 { to { transform: translate(-25vmax, -20vmax) scale(1.4); } }
 
+/* BRILLO EN BOTONES, LINKS Y BADGE */
+
+.button-primary,
+.button-secondary {
+  position: relative;
+  overflow: hidden;
+}
+
+.button-primary::before,
+.button-secondary::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.3) 50%,
+    transparent 65%
+  );
+  transform: translateX(-120%);
+  pointer-events: none;
+}
+
+.button-secondary::before {
+  background: linear-gradient(
+    105deg,
+    transparent 35%,
+    rgba(209, 123, 141, 0.22) 50%,
+    transparent 65%
+  );
+}
+
+.navbar-links a,
+.project-links a,
+.contact-email a {
+  position: relative;
+}
+
+.navbar-links a::after,
+.project-links a::after,
+.contact-email a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 1px;
+  background: var(--accent-text);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.hero-status {
+  cursor: default;
+  transition:
+    border-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.status-dot {
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+  .button-primary:hover::before,
+  .button-secondary:hover::before {
+    transform: translateX(120%);
+    transition: transform 0.7s ease;
+  }
+
+  .button-secondary:hover {
+    box-shadow: 0 0 22px -6px rgba(209, 123, 141, 0.55);
+  }
+
+  .navbar-github:hover {
+    box-shadow: 0 0 18px -6px rgba(209, 123, 141, 0.55);
+  }
+
+  .navbar-links a:hover::after,
+  .project-links a:hover::after,
+  .contact-email a:hover::after {
+    transform: scaleX(1);
+  }
+
+  .hero-status:hover {
+    border-color: rgba(209, 123, 141, 0.5);
+    color: var(--text-primary);
+    box-shadow: 0 0 24px -6px rgba(209, 123, 141, 0.6);
+  }
+
+  .hero-status:hover .status-dot {
+    background: var(--accent-text);
+    box-shadow: 0 0 16px rgba(209, 123, 141, 0.9);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1159,5 +1259,14 @@
   }
     .lava-blob {
     animation: none;
+  }
+    .button-primary::before,
+  .button-secondary::before {
+    display: none;
+  }
+  .navbar-links a::after,
+  .project-links a::after,
+  .contact-email a::after {
+    transition: none;
   }
 }
