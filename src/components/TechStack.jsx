@@ -17,6 +17,8 @@ import {
   SiSpringboot,
   SiMongodb,
   SiMysql,
+  SiPostgresql,
+  SiSupabase,
   SiGit,
   SiGithub,
   SiDocker,
@@ -60,9 +62,13 @@ const technologies = [
   },
   {
     category: "DATABASE",
-    main: [{ name: "MySQL", icon: SiMysql, color: "#4479A1" }],
+    main: [
+      { name: "PostgreSQL", icon: SiPostgresql, color: "#4F7DE8" },
+      { name: "Supabase", icon: SiSupabase, color: "#3FCF8E" },
+    ],
     description: "Gestión y almacenamiento de datos.",
     secondary: [
+      { name: "MySQL", icon: SiMysql, color: "#4479A1" },
       { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
       { name: "Oracle", icon: FaDatabase, color: "#F80000" },
       { name: "SQL", icon: FaDatabase, color: "#C5C8D0" },
