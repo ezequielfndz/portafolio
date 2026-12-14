@@ -118,6 +118,24 @@ El proyecto se desarrolla de forma incremental, utilizando sprints para organiza
 
 ---
 
+## Sprint 8 — Personalidad visual
+
+**Estado:** En progreso
+
+### Objetivos
+
+- [ ] Hacer que el navbar se oculte al bajar y vuelva al subir.
+- [ ] Agregar brillo y zoom a las tarjetas de proyectos.
+- [ ] Mostrar las tecnologías con su icono y color de marca.
+- [ ] Agregar un fondo animado tipo lámpara de lava.
+- [ ] Sumar animaciones de aparición al hacer scroll.
+- [ ] Agregar un halo de luz que siga al cursor.
+- [ ] Agregar brillo en botones y links.
+- [ ] Animar el rol del Hero con escritura automática.
+- [ ] Incorporar una foto personal.
+
+---
+
 ## Flujo de trabajo
 
 1. Definir los objetivos del sprint.
