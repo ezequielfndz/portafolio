@@ -1,12 +1,33 @@
 
 .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid transparent;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.navbar-inner {
   width: min(1120px, 90%);
-  margin: 0 auto;
   height: 88px;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid var(--border);
+}
+
+.navbar-scrolled {
+  background: rgba(16, 17, 21, 0.78);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-bottom-color: var(--border);
+}
+
+.navbar-hidden {
+  transform: translateY(-100%);
 }
 
 .navbar-logo {
@@ -297,7 +318,7 @@
 
 
 @media (max-width: 600px) {
-  .navbar {
+  .navbar-inner {
     height: auto;
     min-height: 75px;
     flex-wrap: wrap;
@@ -986,5 +1007,9 @@
   .button-primary:hover,
   .button-secondary:hover {
     transform: none;
+  }
+
+    .navbar {
+    transition: none;
   }
 }
