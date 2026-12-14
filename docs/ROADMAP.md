@@ -124,8 +124,8 @@ El proyecto se desarrolla de forma incremental, utilizando sprints para organiza
 
 ### Objetivos
 
-- [ ] Hacer que el navbar se oculte al bajar y vuelva al subir.
-- [ ] Agregar brillo y zoom a las tarjetas de proyectos.
+- [x] Hacer que el navbar se oculte al bajar y vuelva al subir.
+- [x] Agregar brillo y zoom a las tarjetas de proyectos.
 - [ ] Mostrar las tecnologías con su icono y color de marca.
 - [ ] Agregar un fondo animado tipo lámpara de lava.
 - [ ] Sumar animaciones de aparición al hacer scroll.
