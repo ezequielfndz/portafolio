@@ -1,4 +1,3 @@
-
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -12,7 +11,15 @@ import "./App.css";
 function App() {
   return (
     <>
-        <a href="#contenido" className="skip-link">
+      <div className="lava-bg" aria-hidden="true">
+        <span className="lava-blob lava-blob-1"></span>
+        <span className="lava-blob lava-blob-2"></span>
+        <span className="lava-blob lava-blob-3"></span>
+        <span className="lava-blob lava-blob-4"></span>
+      </div>
+
+      <a href="#contenido" className="skip-link"></a>
+      <a href="#contenido" className="skip-link">
         Saltar al contenido
       </a>
 
