@@ -128,6 +128,8 @@ El proyecto se desarrolla de forma incremental, utilizando sprints para organiza
 - [x] Agregar brillo y zoom a las tarjetas de proyectos.
 - [x] Mostrar las tecnologías con su icono y color de marca.
 - [x] Agregar un fondo animado tipo lámpara de lava.
+- [x] Animar el rol del Hero con escritura automática.
+- [x] Rediseñar el texto y la ventana de código del Hero.
 - [ ] Sumar animaciones de aparición al hacer scroll.
 - [ ] Agregar un halo de luz que siga al cursor.
 - [ ] Agregar brillo en botones y links.

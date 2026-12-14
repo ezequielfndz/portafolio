@@ -1,3 +1,7 @@
+import { SiJavascript } from "react-icons/si";
+import TypedText from "./TypedText";
+
+const roles = ["Frontend", "Full Stack", "React", "Vue.js"];
 
 function Hero() {
   return (
@@ -8,20 +12,20 @@ function Hero() {
           DISPONIBLE PARA NUEVAS OPORTUNIDADES
         </div>
 
-        <p className="hero-eyebrow">
-          FULL STACK DEVELOPER
-        </p>
-
-        <h1>
-          Construyo experiencias digitales
-          <span> de principio a fin.</span>
+        <h1 aria-label="Hola, soy Ezequiel. Desarrollador Full Stack">
+          <span className="hero-greeting">
+            Hola, soy <b>Ezequiel</b>
+          </span>
+          <span className="hero-title">
+            Desarrollador
+            <TypedText words={roles} />
+          </span>
         </h1>
 
         <p className="hero-description">
-          Soy desarrollador Full Stack, con mayor orientación al
-          Frontend. Diseño y desarrollo interfaces modernas y
-          funcionales, integrando tecnologías Backend para crear
-          aplicaciones completas.
+          Creo interfaces cuidadas y las conecto con un backend
+          sólido. Me gusta que lo que construyo se vea bien y
+          funcione mejor.
         </p>
 
         <div className="hero-actions">
@@ -40,25 +44,15 @@ function Hero() {
             Descargar CV ↓
           </a>
         </div>
-
-        <div className="hero-stack">
-          <span>React</span>
-          <span>Vue.js</span>
-          <span>JavaScript</span>
-          <span>PHP</span>
-          <span>Node.js</span>
-        </div>
       </div>
 
       <div className="hero-decoration">
         <div className="terminal-window" aria-hidden="true">
           <div className="terminal-header">
-            <div className="terminal-dots">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-            <span>developer.js</span>
+            <span className="terminal-tab">
+              <SiJavascript className="terminal-tab-icon" />
+              developer.js
+            </span>
           </div>
 
           <div className="terminal-body">
