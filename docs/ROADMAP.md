@@ -134,7 +134,6 @@ El proyecto se desarrolla de forma incremental, utilizando sprints para organiza
 - [x] Agregar un halo de luz que siga al cursor.
 - [x] Agregar brillo en botones, links y en el badge de disponibilidad.
 - [x] Sumar Supabase y PostgreSQL al stack tecnológico.
-- [ ] Animar el rol del Hero con escritura automática.
 - [ ] Incorporar una foto personal.
 
 ---
