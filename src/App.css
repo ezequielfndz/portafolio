@@ -477,6 +477,48 @@
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: 10px;
+    position: relative;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.project-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(209, 123, 141, 0.16),
+    transparent 65%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+@media (hover: hover) {
+  .project-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(209, 123, 141, 0.45);
+    box-shadow:
+      0 0 0 1px rgba(209, 123, 141, 0.18),
+      0 24px 60px -18px rgba(169, 74, 93, 0.5);
+  }
+
+  .project-card:hover::after {
+    opacity: 1;
+  }
+
+  .project-image-wrapper img {
+    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .project-card:hover .project-image-wrapper img {
+    transform: scale(1.06);
+  }
 }
 
 .project-preview {
@@ -1011,5 +1053,9 @@
 
     .navbar {
     transition: none;
+  }
+  .project-card:hover,
+  .project-card:hover .project-image-wrapper img {
+    transform: none;
   }
 }

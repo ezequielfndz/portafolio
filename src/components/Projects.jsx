@@ -12,6 +12,13 @@ function ProjectLink({ href, label, pending }) {
   );
 }
 
+function handleMouseMove(event) {
+  const card = event.currentTarget;
+  const rect = card.getBoundingClientRect();
+  card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+  card.style.setProperty('--my', `${event.clientY - rect.top}px`);
+}
+
 function Projects() {
   return (
     <section className="section" id="proyectos">
@@ -25,7 +32,11 @@ function Projects() {
       </div>
 
       {projects.map((project, index) => (
-        <article className="project-card" key={project.id}>
+        <article
+          className="project-card"
+          key={project.id}
+          onMouseMove={handleMouseMove}
+        >
           <div className="project-information">
             <div className="project-title-row">
               <div>
