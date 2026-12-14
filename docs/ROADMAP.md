@@ -131,7 +131,7 @@ El proyecto se desarrolla de forma incremental, utilizando sprints para organiza
 - [x] Animar el rol del Hero con escritura automática.
 - [x] Rediseñar el texto y la ventana de código del Hero.
 - [x] Sumar animaciones de aparición al hacer scroll.
-- [ ] Agregar un halo de luz que siga al cursor.
+- [x] Agregar un halo de luz que siga al cursor.
 - [x] Agregar brillo en botones, links y en el badge de disponibilidad.
 - [ ] Animar el rol del Hero con escritura automática.
 - [ ] Incorporar una foto personal.

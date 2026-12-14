@@ -6,6 +6,7 @@ import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import useReveal from "./hooks/useReveal";
+import CursorGlow from "./components/CursorGlow";
 
 import "./App.css";
 
@@ -21,7 +22,6 @@ function App() {
         <span className="lava-blob lava-blob-4"></span>
       </div>
 
-      <a href="#contenido" className="skip-link"></a>
       <a href="#contenido" className="skip-link">
         Saltar al contenido
       </a>
