@@ -5,10 +5,13 @@ import TechStack from "./components/TechStack";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import useReveal from "./hooks/useReveal";
 
 import "./App.css";
 
 function App() {
+  useReveal();
+
   return (
     <>
       <div className="lava-bg" aria-hidden="true">

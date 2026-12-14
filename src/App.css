@@ -1226,6 +1226,29 @@
   }
 }
 
+/* APARICIÓN AL HACER SCROLL */
+
+.reveal {
+  opacity: 0;
+  translate: 0 28px;
+}
+
+.reveal.is-visible {
+  animation: reveal-in 0.7s cubic-bezier(0.2, 0.7, 0.2, 1)
+    var(--reveal-delay, 0ms) both;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    translate: 0 28px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1268,5 +1291,11 @@
   .project-links a::after,
   .contact-email a::after {
     transition: none;
+  }
+  .reveal,
+  .reveal.is-visible {
+    opacity: 1;
+    translate: none;
+    animation: none;
   }
 }
